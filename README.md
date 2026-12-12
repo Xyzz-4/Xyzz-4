@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.webp" alt="Xyz — Building Rose, a voice-first AI assistant for Android" width="100%" />
-</p>
-
 <h1 align="center">Hi, I'm Xyz 👋</h1>
 
 <p align="center">
